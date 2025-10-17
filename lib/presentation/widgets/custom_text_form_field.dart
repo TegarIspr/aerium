@@ -53,12 +53,11 @@ class CustomTextFormField extends StatelessWidget {
     ThemeData theme = Theme.of(context);
     return Container(
       child: TextFormField(
-        controller: controller,
+        autovalidateMode: AutovalidateMode.always, controller: controller,
         style: textFormFieldStyle ??
-            theme.textTheme.subtitle1!.copyWith(color: AppColors.primaryColor),
+            theme.textTheme.titleMedium!.copyWith(color: AppColors.primaryColor),
         validator: validator,
         onTap: onTap,
-        autovalidate: true,
         maxLines: maxLines,
         decoration: InputDecoration(
           border: border,

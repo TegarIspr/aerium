@@ -33,7 +33,7 @@ class Socials extends StatelessWidget {
                   icon: FontAwesomeIcons.github,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.GITHUB_URL);
+                    Functions.launchUri(StringConst.GITHUB_URL);
                   },
                   color: color,
                 ),
@@ -46,7 +46,7 @@ class Socials extends StatelessWidget {
                   icon: FontAwesomeIcons.linkedin,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.LINKED_IN_URL);
+                    Functions.launchUri(StringConst.LINKED_IN_URL);
                   },
                   color: color,
                 ),
@@ -59,7 +59,7 @@ class Socials extends StatelessWidget {
                   icon: FontAwesomeIcons.twitter,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.TWITTER_URL);
+                    Functions.launchUri(StringConst.TWITTER_URL);
                   },
                   color: color,
                 ),
@@ -69,10 +69,10 @@ class Socials extends StatelessWidget {
                   margin: EdgeInsets.symmetric(vertical: Sizes.MARGIN_4),
                 ),
                 SocialButton(
-                  icon: FontAwesomeIcons.telegramPlane,
+                  icon: FontAwesomeIcons.telegram,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.TELEGRAM_URL);
+                    Functions.launchUri(StringConst.TELEGRAM_URL);
                   },
                   color: color,
                 ),
@@ -87,7 +87,7 @@ class Socials extends StatelessWidget {
                   icon: FontAwesomeIcons.github,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.GITHUB_URL);
+                    Functions.launchUri(StringConst.GITHUB_URL);
                   },
                   color: color,
                 ),
@@ -100,7 +100,7 @@ class Socials extends StatelessWidget {
                   icon: FontAwesomeIcons.linkedin,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.LINKED_IN_URL);
+                    Functions.launchUri(StringConst.LINKED_IN_URL);
                   },
                   color: color,
                 ),
@@ -113,7 +113,7 @@ class Socials extends StatelessWidget {
                   icon: FontAwesomeIcons.twitter,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.TWITTER_URL);
+                    Functions.launchUri(StringConst.TWITTER_URL);
                   },
                   color: color,
                 ),
@@ -123,10 +123,10 @@ class Socials extends StatelessWidget {
                   color: barColor,
                 ),
                 SocialButton(
-                  icon: FontAwesomeIcons.telegramPlane,
+                  icon: FontAwesomeIcons.telegram,
                   alignment: alignment,
                   onPressed: () {
-                    Functions.launchUrl(StringConst.TELEGRAM_URL);
+                    Functions.launchUri(StringConst.TELEGRAM_URL);
                   },
                   color: color,
                 ),

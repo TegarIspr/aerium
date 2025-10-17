@@ -15,10 +15,10 @@ class ExperiencePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ScreenTypeLayout(
-        mobile: ExperiencePageMobile(),
-        tablet: ExperiencePageDesktop(),
-        desktop: ExperiencePageDesktop(),
+      body: ScreenTypeLayout.builder(
+        mobile: (context) => ExperiencePageMobile(),
+        tablet: (context) => ExperiencePageDesktop(),
+        desktop: (context) => ExperiencePageDesktop(),
       ),
     );
   }

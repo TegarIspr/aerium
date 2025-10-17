@@ -15,10 +15,10 @@ class CertificationPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ScreenTypeLayout(
-        mobile: CertificationPageMobile(),
-        tablet: CertificationPageDesktop(),
-        desktop: CertificationPageDesktop(),
+      body: ScreenTypeLayout.builder(
+        mobile: (context) => CertificationPageMobile(),
+        tablet: (context) => CertificationPageDesktop(),
+        desktop: (context) => CertificationPageDesktop(),
       ),
     );
   }

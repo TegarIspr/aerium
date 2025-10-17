@@ -37,7 +37,7 @@ class ContactInfo extends StatelessWidget {
           Text(
             contactType,
             style: contactTypeTextStyle ??
-                theme.textTheme.headline5!.copyWith(
+                theme.textTheme.headlineSmall!.copyWith(
                   color: AppColors.accentColor2,
                 ),
           ),
@@ -56,7 +56,7 @@ class ContactInfo extends StatelessWidget {
                 Text(
                   contact,
                   style: contactTextStyle ??
-                      theme.textTheme.bodyText1!.copyWith(
+                      theme.textTheme.bodyLarge!.copyWith(
                         fontSize: Sizes.TEXT_SIZE_18,
                         color: AppColors.black,
                       ),

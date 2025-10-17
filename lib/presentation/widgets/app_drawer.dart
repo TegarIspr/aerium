@@ -83,7 +83,7 @@ class AppDrawer extends StatelessWidget {
               children: [
                 Text(
                   StringConst.DESIGNED_IN,
-                  style: theme.textTheme.bodyText1!.copyWith(
+                  style: theme.textTheme.bodyLarge!.copyWith(
                     color: AppColors.accentColor2,
                     fontSize: Sizes.TEXT_SIZE_10,
                   ),
@@ -101,7 +101,7 @@ class AppDrawer extends StatelessWidget {
               children: [
                 Text(
                   StringConst.BUILT_BY + ", " + StringConst.DESIGNED_BY,
-                  style: theme.textTheme.bodyText1!.copyWith(
+                  style: theme.textTheme.bodyLarge!.copyWith(
                     color: AppColors.accentColor2,
                     fontSize: Sizes.TEXT_SIZE_10,
                   ),
@@ -125,9 +125,9 @@ class AppDrawer extends StatelessWidget {
         MenuItem(
           onTap: () {
             if (menuList[i].title == StringConst.RESUME) {
-              Functions.launchUrl(DocumentPath.CV);
+              Functions.launchUri(DocumentPath.CV);
             } else if (menuList[i].title == StringConst.CONTACT) {
-              Functions.launchUrl(StringConst.EMAIL_URL);
+              Functions.launchUri(StringConst.EMAIL_URL);
             } else {
               Navigator.of(context).pushNamed(menuList[i].routeName);
             }

@@ -60,7 +60,7 @@ class _AboutPageDesktopState extends State<AboutPageDesktop>
         setState(() {
           _isAboutContentVisible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playFlickerAnimation();
         });
       }
@@ -71,7 +71,7 @@ class _AboutPageDesktopState extends State<AboutPageDesktop>
         setState(() {
           _isSubtitleVisible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playFlickerAnimation2();
         });
       }
@@ -82,7 +82,7 @@ class _AboutPageDesktopState extends State<AboutPageDesktop>
         setState(() {
           _visible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playAboutDevAnimation();
         });
       }
@@ -365,7 +365,7 @@ class _AboutPageDesktopState extends State<AboutPageDesktop>
                 textColor: AppColors.primaryColor,
                 fadeInColor: AppColors.primaryColor,
                 controller: _flickerAnimationController.view,
-                textStyle: theme.textTheme.bodyText1!.copyWith(
+                textStyle: theme.textTheme.bodyLarge!.copyWith(
                   fontSize: Sizes.TEXT_SIZE_18,
                   fontWeight: FontWeight.w400,
                   color: AppColors.accentColor2,
@@ -384,7 +384,7 @@ class _AboutPageDesktopState extends State<AboutPageDesktop>
                       textColor: AppColors.primaryColor,
                       fadeInColor: AppColors.primaryColor,
                       controller: _flickerAnimationController2.view,
-                      textStyle: theme.textTheme.subtitle1!.copyWith(
+                      textStyle: theme.textTheme.titleMedium!.copyWith(
                         fontSize: Sizes.TEXT_SIZE_34,
                         color: AppColors.accentColor2,
                       ),
@@ -396,7 +396,7 @@ class _AboutPageDesktopState extends State<AboutPageDesktop>
                 duration: _aboutDevAnimationController.duration!,
                 child: Text(
                   StringConst.ABOUT_DEV_TEXT,
-                  style: theme.textTheme.bodyText2!.copyWith(
+                  style: theme.textTheme.bodyMedium!.copyWith(
                     color: AppColors.black,
                     fontSize: Sizes.TEXT_SIZE_16,
                   ),

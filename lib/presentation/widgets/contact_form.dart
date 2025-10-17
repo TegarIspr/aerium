@@ -70,14 +70,21 @@ class SendMessageButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     ThemeData theme = Theme.of(context);
-    return FlatButton(
+    return TextButton(
       onPressed: onPressed,
+      style: TextButton.styleFrom(
+        // Define foreground color (text/icon color)
+        foregroundColor: AppColors.grey100,
+        // Define background color if needed when pressed/hovered
+        // backgroundColor: theme.primaryColor, // Optional, for background
+      ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Text(
             message,
-            style: theme.textTheme.headline6!.copyWith(color: AppColors.grey100),
+            style: theme.textTheme
+                .titleLarge, // titleLarge is usually a Text style, color handled by styleFrom
           ),
           SpaceW12(),
           CircularContainer(

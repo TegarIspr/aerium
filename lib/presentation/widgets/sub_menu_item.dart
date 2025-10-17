@@ -36,7 +36,7 @@ class SubMenuItem extends StatelessWidget {
             isSelected! ? SpaceW8() : Container(),
             Text(
               title,
-              style: textStyle ?? theme.textTheme.headline6!.copyWith(),
+              style: textStyle ?? theme.textTheme.titleLarge!.copyWith(),
             )
           ],
         ),

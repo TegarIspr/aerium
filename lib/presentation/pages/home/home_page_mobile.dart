@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:flutter/material.dart';
 import 'package:aerium/core/layout/adaptive.dart';
 import 'package:aerium/core/utils/functions.dart';
@@ -22,6 +24,10 @@ class _HomePageMobileState extends State<HomePageMobile> {
   @override
   Widget build(BuildContext context) {
     ThemeData theme = Theme.of(context);
+
+    // Panggil _buildDevImage dengan context dan simpan hasilnya
+    Widget devImageWidget = _buildDevImage(context);
+
     return Scaffold(
       key: _scaffoldKey,
       drawer: AppDrawer(
@@ -31,6 +37,7 @@ class _HomePageMobileState extends State<HomePageMobile> {
       body: Container(
         child: Stack(
           children: [
+            // Kolom konten utama
             Column(
               children: [
                 Row(
@@ -55,14 +62,15 @@ class _HomePageMobileState extends State<HomePageMobile> {
                                 children: [
                                   Text(
                                     StringConst.DEV_NAME,
-                                    style: theme.textTheme.headline4!.copyWith(
+                                    style: theme.textTheme.headlineMedium!
+                                        .copyWith(
                                       color: AppColors.secondaryColor,
                                     ),
                                   ),
                                   SpaceH8(),
                                   Text(
                                     StringConst.SPECIALITY,
-                                    style: theme.textTheme.headline6!.copyWith(
+                                    style: theme.textTheme.titleLarge!.copyWith(
                                       color: AppColors.secondaryColor,
                                     ),
                                   ),
@@ -87,7 +95,7 @@ class _HomePageMobileState extends State<HomePageMobile> {
                                         StringConst.VIEW_PORTFOLIO,
                                         textAlign: TextAlign.end,
                                         style:
-                                            theme.textTheme.bodyText1!.copyWith(
+                                            theme.textTheme.bodyLarge!.copyWith(
                                           color: AppColors.secondaryColor,
                                           fontSize: Sizes.TEXT_SIZE_18,
                                         ),
@@ -126,16 +134,22 @@ class _HomePageMobileState extends State<HomePageMobile> {
                 )
               ],
             ),
-            _buildAppBar(),
-            _buildDevImage(),
-            _buildSocials(),
+            // AppBar
+            _buildAppBar(
+                context), // Pastikan juga _buildAppBar menerima context
+            // Gambar Dev dengan blur
+            devImageWidget, // Gunakan widget yang telah dibuat sebelumnya
+            // Socials
+            _buildSocials(
+                context), // Pastikan _buildSocials menerima context jika perlu
           ],
         ),
       ),
     );
   }
 
-  Widget _buildAppBar() {
+  Widget _buildAppBar(BuildContext context) {
+    // Tambahkan context
     return Container(
       padding: EdgeInsets.symmetric(
         horizontal: Sizes.PADDING_16,
@@ -158,7 +172,7 @@ class _HomePageMobileState extends State<HomePageMobile> {
             color: AppColors.primaryColor,
             child: InkWell(
               onTap: () {
-                Functions.launchUrl(StringConst.EMAIL_URL);
+                Functions.launchUri(StringConst.EMAIL_URL);
 //                Navigator.pushNamed(
 //                  context,
 //                  ContactPage.contactPageRoute,
@@ -175,21 +189,33 @@ class _HomePageMobileState extends State<HomePageMobile> {
     );
   }
 
-  Widget _buildDevImage() {
+  Widget _buildDevImage(BuildContext context) {
+    // Tambahkan context
     return Positioned(
       top: 56,
       right: -assignWidth(context: context, fraction: 0.42),
-      child: Container(
-        child: Image.asset(
-          ImagePath.DEV,
-          height: assignHeight(context: context, fraction: 1),
-          fit: BoxFit.cover,
+      child: ClipRect(
+        // ClipRect untuk membatasi tampilan ke ukuran Container
+        child: BackdropFilter(
+          filter: ImageFilter.blur(
+              sigmaX: 5.0, sigmaY: 5.0), // Atur intensitas blur
+          child: Container(
+            width: assignWidth(context: context, fraction: 0.42) *
+                2, // Sesuaikan lebar jika perlu
+            height: assignHeight(context: context, fraction: 1),
+            child: Image.asset(
+              ImagePath.DEV,
+              height: assignHeight(context: context, fraction: 1),
+              fit: BoxFit.cover,
+            ),
+          ),
         ),
       ),
     );
   }
 
-  Widget _buildSocials() {
+  Widget _buildSocials(BuildContext context) {
+    // Tambahkan context jika helper membutuhkannya
     return Positioned(
       right: Sizes.SIZE_16,
       bottom: Sizes.SIZE_30,

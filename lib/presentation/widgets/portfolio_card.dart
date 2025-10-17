@@ -122,7 +122,7 @@ class _PortfolioCardState extends State<PortfolioCard>
                               widget.title!,
                               textAlign: TextAlign.center,
                               style: widget.titleTextStyle ??
-                                  theme.textTheme.headline4!.copyWith(
+                                  theme.textTheme.headlineMedium!.copyWith(
                                     color: AppColors.secondaryColor,
                                   ),
                             ),
@@ -131,7 +131,7 @@ class _PortfolioCardState extends State<PortfolioCard>
                               widget.subtitle!,
                               textAlign: TextAlign.center,
                               style: widget.subtitleTextStyle ??
-                                  theme.textTheme.bodyText1!.copyWith(
+                                  theme.textTheme.bodyLarge!.copyWith(
                                       color: AppColors.secondaryColor,
                                       fontSize: Sizes.TEXT_SIZE_16),
                             ),
@@ -139,7 +139,7 @@ class _PortfolioCardState extends State<PortfolioCard>
                             Text(
                               widget.actionTitleTextStyle as String? ?? widget.actionTitle!,
                               textAlign: TextAlign.center,
-                              style: theme.textTheme.subtitle1!
+                              style: theme.textTheme.titleMedium!
                                   .copyWith(color: AppColors.secondaryColor),
                             ),
                             SpaceH4(),

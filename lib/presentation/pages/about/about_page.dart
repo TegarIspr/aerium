@@ -15,10 +15,10 @@ class AboutPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ScreenTypeLayout(
-        mobile: AboutPageMobile(),
-        tablet: AboutPageDesktop(),
-        desktop: AboutPageDesktop(),
+      body: ScreenTypeLayout.builder(
+        mobile: (context) => AboutPageMobile(),
+        tablet: (context) => AboutPageDesktop(),
+        desktop: (context) => AboutPageDesktop(),
       ),
     );
   }

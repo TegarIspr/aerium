@@ -38,7 +38,7 @@ class _AboutPageMobileState extends State<AboutPageMobile>
       duration: const Duration(milliseconds: 1000),
       vsync: this,
     );
-    WidgetsBinding.instance!.addPostFrameCallback((_) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
       _playFlickerAnimation();
     });
     initializeTweens();
@@ -47,7 +47,7 @@ class _AboutPageMobileState extends State<AboutPageMobile>
         setState(() {
           _isPunchLineVisible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playFlickerAnimation2();
         });
       }
@@ -58,7 +58,7 @@ class _AboutPageMobileState extends State<AboutPageMobile>
         setState(() {
           _isContentVisible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playAnimation();
         });
       }
@@ -154,7 +154,7 @@ class _AboutPageMobileState extends State<AboutPageMobile>
                   textColor: AppColors.primaryColor,
                   fadeInColor: AppColors.primaryColor,
                   controller: _flickerAnimationController.view,
-                  textStyle: theme.textTheme.bodyText1!.copyWith(
+                  textStyle: theme.textTheme.bodyLarge!.copyWith(
                     fontSize: Sizes.TEXT_SIZE_16,
                     fontWeight: FontWeight.w400,
                     color: AppColors.accentColor2,
@@ -173,7 +173,7 @@ class _AboutPageMobileState extends State<AboutPageMobile>
                         textColor: AppColors.primaryColor,
                         fadeInColor: AppColors.primaryColor,
                         controller: _flickerAnimationController2.view,
-                        textStyle: theme.textTheme.subtitle1!.copyWith(
+                        textStyle: theme.textTheme.titleMedium!.copyWith(
                           fontSize: Sizes.TEXT_SIZE_24,
                           color: AppColors.primaryColor,
                         ),
@@ -219,7 +219,7 @@ class _AboutPageMobileState extends State<AboutPageMobile>
       animation: _controller,
       child: Text(
         StringConst.ABOUT_DEV_TEXT,
-        style: theme.textTheme.bodyText1!.copyWith(color: AppColors.bodyText1),
+        style: theme.textTheme.bodyLarge!.copyWith(color: AppColors.bodyText1),
       ),
       builder: (BuildContext context, Widget? child) {
         return FadeTransition(

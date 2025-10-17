@@ -58,7 +58,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
         setState(() {
           _isHeadingVisible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playFlickerAnimation();
         });
       }
@@ -68,7 +68,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
         setState(() {
           _isContentVisible = true;
         });
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           _playProjectContentAnimation();
         });
       }
@@ -273,7 +273,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
                         children: [
                           Text(
                             widget.projectDetails!.projectDescription,
-                            style: theme.textTheme.bodyText1!.copyWith(
+                            style: theme.textTheme.bodyLarge!.copyWith(
                               color: AppColors.primaryColor,
                               fontSize: Sizes.TEXT_SIZE_16,
                             ),
@@ -282,7 +282,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
                           Text(
                             StringConst.BUILT_WITH +
                                 widget.projectDetails!.technologyUsed!,
-                            style: theme.textTheme.headline6!.copyWith(
+                            style: theme.textTheme.titleLarge!.copyWith(
                               color: AppColors.primaryColor,
                               fontSize: Sizes.TEXT_SIZE_14,
                             ),
@@ -291,7 +291,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
                           !widget.projectDetails!.hasBeenReleased!
                               ? Text(
                                   StringConst.COMING_SOON,
-                                  style: theme.textTheme.headline6!.copyWith(
+                                  style: theme.textTheme.titleLarge!.copyWith(
                                     color: AppColors.primaryColor,
                                     fontSize: Sizes.TEXT_SIZE_16,
                                   ),
@@ -309,7 +309,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
                                   ? SocialButton(
                                       icon: FontAwesomeIcons.github,
                                       onPressed: () {
-                                        Functions.launchUrl(
+                                        Functions.launchUri(
                                           widget.projectDetails!.gitHubUrl!,
                                         );
                                       },
@@ -318,7 +318,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
                               widget.projectDetails!.isOnPlayStore!
                                   ? InkWell(
                                       onTap: () {
-                                        Functions.launchUrl(
+                                        Functions.launchUri(
                                           widget.projectDetails!.playStoreUrl!,
                                         );
                                       },
@@ -338,7 +338,7 @@ class _ProjectDetailDesktopState extends State<ProjectDetailDesktop>
                                   ? SocialButton(
                                       icon: FeatherIcons.globe,
                                       onPressed: () {
-                                        Functions.launchUrl(
+                                        Functions.launchUri(
                                             widget.projectDetails!.webUrl!);
                                       },
                                     )

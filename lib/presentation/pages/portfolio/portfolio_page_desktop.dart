@@ -44,7 +44,7 @@ class _PortfolioPageDesktopState extends State<PortfolioPageDesktop>
         setState(() {
           _isPortfolioVisible = true;
         });
-        WidgetsBinding.instance!.addPersistentFrameCallback((_) {
+        WidgetsBinding.instance.addPersistentFrameCallback((_) {
           _playPortfolioAnimation();
         });
       }

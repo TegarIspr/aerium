@@ -32,12 +32,12 @@ class ExperiencePageMobile extends StatelessWidget {
               indicatorColor: AppColors.complimentColor1,
               labelColor: AppColors.complimentColor1,
               labelPadding: EdgeInsets.all(Sizes.PADDING_8),
-              labelStyle: theme.textTheme.headline6!.copyWith(
+              labelStyle: theme.textTheme.titleLarge!.copyWith(
                 fontSize: Sizes.TEXT_SIZE_16,
                 fontWeight: FontWeight.w600,
               ),
               unselectedLabelColor: AppColors.accentColor,
-              unselectedLabelStyle: theme.textTheme.bodyText1!.copyWith(
+              unselectedLabelStyle: theme.textTheme.bodyLarge!.copyWith(
                 fontSize: Sizes.TEXT_SIZE_16,
                 fontWeight: FontWeight.w600,
               ),

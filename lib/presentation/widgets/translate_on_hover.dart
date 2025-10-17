@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+import 'package:vector_math/vector_math_64.dart';
 
 class TranslateOnHover extends StatefulWidget {
   final Widget? child;
@@ -11,7 +11,9 @@ class TranslateOnHover extends StatefulWidget {
 
 class _TranslateOnHoverState extends State<TranslateOnHover> {
   final nonHoverTransform = Matrix4.identity();
-  final hoverTransform = Matrix4.identity()..translate(0, -5, 0);
+  // Use translateByVector3 instead of translate
+  final hoverTransform = Matrix4.identity()
+    ..translateByVector3(Vector3(0, -5, 0));
 
   bool _hovering = false;
 

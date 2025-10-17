@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/scheduler.dart';
 import 'package:aerium/presentation/widgets/horizontal_bar.dart';
 import 'package:aerium/presentation/widgets/spaces.dart';
 import 'package:aerium/values/values.dart';
@@ -92,7 +91,7 @@ class _MenuItemState extends State<MenuItem> with TickerProviderStateMixin {
                       fadeInColor: AppColors.accentColor,
                       controller: _controller.view,
                       textStyle: !widget.selected
-                          ? theme.textTheme.bodyText1!
+                          ? theme.textTheme.bodyLarge!
                               .copyWith(fontSize: Sizes.TEXT_SIZE_16)
                           : null,
                     ),
@@ -108,7 +107,7 @@ class _MenuItemState extends State<MenuItem> with TickerProviderStateMixin {
 //                      mainAxisAlignment: MainAxisAlignment.center,
                       controller: _controller.view,
                       textStyle: !widget.selected
-                          ? theme.textTheme.bodyText1!.copyWith(
+                          ? theme.textTheme.bodyLarge!.copyWith(
                               fontSize: Sizes.TEXT_SIZE_16,
                               color: AppColors.accentColor2,
                             )

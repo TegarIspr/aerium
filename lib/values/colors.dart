@@ -1,4 +1,4 @@
-part of values;
+part of values; // Assuming this line exists in your original file
 
 class AppColors {
   static const double primaryColorOpacity = 0.1;
@@ -54,6 +54,7 @@ class AppColors {
     Color color = AppColors.primaryColor,
     double opacity = 0.5,
   }) {
-    return color.withOpacity(opacity);
+    // Use withValues instead of withOpacity
+    return color.withValues(alpha: opacity);
   }
 }

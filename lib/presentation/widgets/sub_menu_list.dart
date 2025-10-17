@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:aerium/presentation/widgets/skill_level.dart';
 import 'package:aerium/presentation/widgets/spaces.dart';
 import 'package:aerium/presentation/widgets/sub_menu_item.dart';
@@ -40,7 +39,7 @@ class _SubMenuListState extends State<SubMenuList>
     _playAnimation();
     _controller.addStatusListener((status) {
       if (status == AnimationStatus.completed) {
-        WidgetsBinding.instance!.addPostFrameCallback((_) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
           setState(() {
             _isSkillsVisible = true;
           });
@@ -163,7 +162,7 @@ class _SubMenuListState extends State<SubMenuList>
         } else {
           return Text(
             menuData[index].content!,
-            style: theme.textTheme.bodyText2!.copyWith(
+            style: theme.textTheme.bodyMedium!.copyWith(
               color: AppColors.black,
               fontSize: Sizes.TEXT_SIZE_16,
             ),

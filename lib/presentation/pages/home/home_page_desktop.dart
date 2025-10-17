@@ -81,10 +81,10 @@ class _HomePageDesktopState extends State<HomePageDesktop> {
                     ),
                     ContentWrapper(
                       width: assignWidth(context: context, fraction: 0.5),
-                      color: AppColors.secondaryColor,
+                      color: AppColors.primaryColor,
                       child: TrailingInfo(
                         onLeadingWidgetPressed: () {
-                          Functions.launchUrl(StringConst.EMAIL_URL);
+                          Functions.launchUri(StringConst.EMAIL_URL);
 //                          Navigator.pushNamed(
 //                            context,
 //                            ContactPage.contactPageRoute,
@@ -95,7 +95,7 @@ class _HomePageDesktopState extends State<HomePageDesktop> {
                           children: [
                             Text(
                               StringConst.SEND_ME_A_MESSAGE,
-                              style: theme.textTheme.bodyText1!.copyWith(
+                              style: theme.textTheme.bodyLarge!.copyWith(
                                 color: AppColors.primaryColor,
                               ),
                             ),
@@ -123,7 +123,7 @@ class _HomePageDesktopState extends State<HomePageDesktop> {
                           children: [
                             Text(
                               StringConst.VIEW_PORTFOLIO,
-                              style: theme.textTheme.bodyText1!.copyWith(
+                              style: theme.textTheme.bodyLarge!.copyWith(
                                 color: AppColors.primaryColor,
                               ),
                             ),

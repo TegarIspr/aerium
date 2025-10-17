@@ -15,10 +15,10 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ScreenTypeLayout(
-        mobile: HomePageMobile(),
-        tablet: HomePageDesktop(),
-        desktop: HomePageDesktop(),
+      body: ScreenTypeLayout.builder(
+        mobile: (context) => HomePageMobile(),
+        tablet: (context) => HomePageDesktop(),
+        desktop: (context) => HomePageDesktop(),
       ),
     );
   }

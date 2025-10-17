@@ -47,13 +47,14 @@ class ExperienceTree extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(Sizes.RADIUS_20),
                 color: headBackgroundColor ??
-                    AppColors.primaryColor
-                        .withOpacity(AppColors.primaryColorOpacity),
+                    AppColors.primaryColor.withValues(
+                      alpha: AppColors.primaryColorOpacity,
+                    ), // Replaced withValues()
               ),
               child: Text(
                 headTitle!,
                 style: headTitleStyle ??
-                    theme.textTheme.subtitle1!
+                    theme.textTheme.titleMedium!
                         .copyWith(color: AppColors.accentColor2),
               ),
             ),
@@ -70,13 +71,14 @@ class ExperienceTree extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(Sizes.RADIUS_20),
                 color: tailBackgroundColor ??
-                    AppColors.primaryColor
-                        .withOpacity(AppColors.primaryColorOpacity),
+                    AppColors.primaryColor.withValues(
+                      alpha: AppColors.primaryColorOpacity,
+                    ), // Replaced withValues()
               ),
               child: Text(
                 tailTitle!,
                 style: tailTitleStyle ??
-                    theme.textTheme.subtitle1!
+                    theme.textTheme.titleMedium!
                         .copyWith(color: AppColors.accentColor2),
               ),
             ),
@@ -151,7 +153,7 @@ class _ExperienceBranchState extends State<ExperienceBranch> {
   void initState() {
     offsetRoleLeaf = (widget.height / 5) - 10;
     offsetLocationLeaf = (widget.height / 2) - 16;
-    WidgetsBinding.instance!.addPostFrameCallback((_) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
       _getHeightOfRoleLeaf();
     });
     super.initState();
@@ -176,10 +178,12 @@ class _ExperienceBranchState extends State<ExperienceBranch> {
       foregroundPainter: widget.customPainter ??
           TreePainter(
             stalk: 0.1,
-            veinsColor: AppColors.primaryColor
-                .withOpacity(AppColors.primaryColorOpacity),
-            outerJointColor: AppColors.primaryColor
-                .withOpacity(AppColors.primaryColorOpacity),
+            veinsColor: AppColors.primaryColor.withValues(
+              alpha: AppColors.primaryColorOpacity,
+            ), // Replaced withValues()
+            outerJointColor: AppColors.primaryColor.withValues(
+              alpha: AppColors.primaryColorOpacity,
+            ), // Replaced withValues()
             innerJointColor: AppColors.primaryColor,
           ),
       child: Container(
@@ -213,7 +217,7 @@ class _ExperienceBranchState extends State<ExperienceBranch> {
                 child: RoleLeaf(
                   company: widget.company,
                   onTap: () {
-                    Functions.launchUrl(widget.companyUrl!);
+                    Functions.launchUri(widget.companyUrl!);
                   },
                   position: widget.position,
                   roles: widget.roles,
@@ -256,7 +260,8 @@ class LocationDateLeaf extends StatelessWidget {
               Text(
                 duration!,
                 style: durationTextStyle ??
-                    theme.textTheme.bodyText2!.copyWith(color: AppColors.black),
+                    theme.textTheme.bodyMedium!
+                        .copyWith(color: AppColors.black),
               ),
               SpaceW4(),
               durationIcon ??
@@ -274,7 +279,8 @@ class LocationDateLeaf extends StatelessWidget {
               Text(
                 location!,
                 style: locationTextStyle ??
-                    theme.textTheme.bodyText2!.copyWith(color: AppColors.black),
+                    theme.textTheme.bodyMedium!
+                        .copyWith(color: AppColors.black),
               ),
               SpaceW4(),
               locationIcon ??
@@ -322,7 +328,7 @@ class RoleLeaf extends StatelessWidget {
             child: Text(
               company!,
               style: companyTextStyle ??
-                  theme.textTheme.subtitle1!.copyWith(
+                  theme.textTheme.titleMedium!.copyWith(
                       fontSize: Sizes.TEXT_SIZE_18,
                       color: AppColors.accentColor2),
             ),
@@ -330,7 +336,7 @@ class RoleLeaf extends StatelessWidget {
           Text(
             position!,
             style: positionTextStyle ??
-                theme.textTheme.subtitle2!.copyWith(
+                theme.textTheme.titleSmall!.copyWith(
                     fontStyle: FontStyle.italic, color: AppColors.accentColor2),
           ),
           SpaceH8(),
@@ -354,7 +360,7 @@ class RoleLeaf extends StatelessWidget {
         Role(
           role: roles[index],
           roleTextStyle: roleTextStyle ??
-              theme.textTheme.bodyText2!.copyWith(color: AppColors.black),
+              theme.textTheme.bodyMedium!.copyWith(color: AppColors.black),
           color: AppColors.primaryColor,
         ),
       );

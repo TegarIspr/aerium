@@ -3,7 +3,7 @@ part of values;
 class StringConst {
   //strings
   static const String APP_NAME = "Aerium";
-  static const String APP_TITLE = "David Cobbina Portfolio";
+  static const String APP_TITLE = "Tegar Ispr Portfolio";
   static const String SITE_URL = "https://davidcobbina.com";
 
   static const String HOME = "Home";
@@ -16,14 +16,14 @@ class StringConst {
   static const String PHONE_NUMBER = "Phone Number";
   static const String RESUME = "Resume";
   static const String CERTIFICATIONS = "Certifications";
-  static const String EMAIL_VALUE = "davidcobbina47@gmail.com";
+  static const String EMAIL_VALUE = "tegarispr.id@gmail.com";
 
   static const String MESSAGE_ME = "Message me";
   static const String GET_IN_TOUCH = "Get in touch";
   static const String VIEW = "View";
   static const String COMING_SOON = "COMING SOON !!";
   static const String BUILT_WITH = "Built with ";
-  static const String DEV_EMAIL = "davidcobbina47@gmail.com";
+  static const String DEV_EMAIL = "tegarispr.id@gmail.com";
   static const String EMAIL_URL = "mailto:<$DEV_EMAIL>?subject=&body=";
 
   static const String KEY_SKILLS = "KEY SKILLS";
@@ -36,15 +36,15 @@ class StringConst {
   static const String PROJECT_NAME = "Project Name";
 
   static const String INTRO = "Hi, my name is";
-  static const String DEV_NAME = "David Cobbina";
+  static const String DEV_NAME = "Tegar Is Prayogi";
   static const String PUNCH_LINE = "I build things with flutter";
   static const String SPECIALITY = "FLUTTER DEV";
-  static const String DESIGNED_IN = "Made in Ghana with ";
+  static const String DESIGNED_IN = "Made in Indonesia with ";
   static const String DESIGNED_BY = "Designed by Pavel G. ";
-  static const String BUILT_BY = "Built by David Cobbina ";
+  static const String BUILT_BY = "Rebuilt by Tegar Is Prayogi";
 
   static const String ABOUT_DEV_TEXT =
-      "I'm a software engineer based in Ghana, specializing in building high quality mobile and web applications with a strong passion for opensource work. My goal is to always build pixel perfect high performant applications that provides users with a rich experience.";
+      "I'm a software engineer based in Indonesia, specializing in building high quality mobile and web applications with a strong passion for opensource work. My goal is to always build pixel perfect high performant applications that provides users with a rich experience.";
 
   static const String EDUCATION_TEXT =
       "I am self taught programmer who graduated from Kwame Nkrumah Univeristy of Science Technology with a degree in Agricultural Engineering. I love learning and writing computer programs.";
@@ -84,8 +84,7 @@ class StringConst {
 
   //Socials
   static const String GITHUB_URL = "https://github.com/david-legend";
-  static const String LINKED_IN_URL =
-      "https://www.linkedin.com/in/david-cobbina-7b0226119";
+  static const String LINKED_IN_URL = "https://www.linkedin.com/in/kn9r";
   static const String TWITTER_URL = "https://twitter.com/DavidLegend47";
   static const String INSTAGRAM_URL =
       "https://www.instagram.com/david_legend_47";
@@ -115,22 +114,23 @@ class StringConst {
   static const String ASSOCIATE_ANDROID_DEV = "Associate Android Developer";
   static const String DATA_SCIENCE = "Data Science";
   static const String ANDROID_BASICS = "Android Basics";
+  static const String PUZZLE_HACK = "Flutter Puzzle Hack";
 
   //Experience
-  static const String CURRENT_MONTH_YEAR = "May 2020 - Current";
-  static const String STARTED_MONTH_YEAR = "May 2017";
+  static const String CURRENT_MONTH_YEAR = "Feb 2024 - Current";
+  static const String STARTED_MONTH_YEAR = "Feb 2021";
 
-  static const String COMPANY_1 = "Makedu";
-  static const String COMPANY_1_URL = "https://bewsys.com/";
-  static const String POSITION_1 = "Software Engineer Intern";
+  static const String COMPANY_1 = "PT Gupu Farmtech Indonesia";
+  static const String COMPANY_1_URL = "";
+  static const String POSITION_1 = "Mobile Application Developer";
   static const String COMPANY_1_ROLE_1 =
-      "Built a Quiz app under the supervision of software engineers using PHP and Javascript";
+      "Designed user-friendly interfaces to facilitate easy access to livestock data.";
   static const String COMPANY_1_ROLE_2 =
-      "Architected and implemented the Back-end and Front-end of a Web application used for receiving complaints and feedback from other live apps.";
+      "Implemented Bluetooth connectivity for real-time data synchronization. ";
   static const String COMPANY_1_ROLE_3 =
-      "Learnt about Database programming and SQL";
-  static const String LOCATION_1 = "Aprade - Kumasi";
-  static const String DURATION_1 = "May 2017 - July 2017";
+      "Worked closely with a startup team to innovate solutions in agricultural technology.";
+  static const String LOCATION_1 = "Serang, Banten - Indonesia";
+  static const String DURATION_1 = "Feb 2021 - Jan 2022";
 
   static const String COMPANY_2 = "Shrinq";
   static const String COMPANY_2_URL = "https://shrinqghana.com/";

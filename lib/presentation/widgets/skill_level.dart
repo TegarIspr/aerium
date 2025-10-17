@@ -47,7 +47,7 @@ class SkillLevel extends StatelessWidget {
                 child: Text(
                   actualSkillLevel.toString(),
                   style: textStyle ??
-                      theme.textTheme.subtitle1!.copyWith(
+                      theme.textTheme.titleMedium!.copyWith(
                         color: AppColors.accentColor2,
                       ),
                 ),
@@ -77,7 +77,7 @@ class SkillLevel extends StatelessWidget {
             child: Text(
               skillName,
               style: skillNameTextStyle ??
-                  theme.textTheme.subtitle1!.copyWith(
+                  theme.textTheme.titleMedium!.copyWith(
                     color: AppColors.accentColor2,
                   ),
             ),

@@ -196,6 +196,6 @@ class _CertificationPageDesktopState extends State<CertificationPageDesktop>
   }
 
   void _viewCertificate(String url) {
-    Functions.launchUrl(url);
+    Functions.launchUri(url);
   }
 }

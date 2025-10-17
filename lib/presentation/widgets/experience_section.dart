@@ -43,17 +43,17 @@ class ExperienceSection extends StatelessWidget {
               Text(
                 position,
                 style: positionTextStyle ??
-                    theme.textTheme.headline6!.copyWith(
+                    theme.textTheme.titleLarge!.copyWith(
                       color: AppColors.complimentColor2,
                     ),
               ),
               SpaceW4(),
               InkWell(
-                onTap: onTap ?? (() => Functions.launchUrl(companyUrl!)),
+                onTap: onTap ?? (() => Functions.launchUri(companyUrl!)),
                 child: Text(
                   '@' + company!,
                   style: companyTextStyle ??
-                      theme.textTheme.headline6!.copyWith(
+                      theme.textTheme.titleLarge!.copyWith(
                         color: AppColors.complimentColor1,
                       ),
                 ),
@@ -63,7 +63,7 @@ class ExperienceSection extends StatelessWidget {
           Text(
             location,
             style: locationTextStyle ??
-                theme.textTheme.bodyText1!.copyWith(
+                theme.textTheme.bodyLarge!.copyWith(
                   fontSize: Sizes.TEXT_SIZE_16,
                   color: AppColors.accentColor,
                 ),
@@ -72,7 +72,7 @@ class ExperienceSection extends StatelessWidget {
           Text(
             duration,
             style: durationTextStyle ??
-                theme.textTheme.bodyText1!.copyWith(
+                theme.textTheme.bodyLarge!.copyWith(
                   fontSize: Sizes.TEXT_SIZE_16,
                   color: AppColors.accentColor,
                 ),
@@ -125,7 +125,7 @@ class Role extends StatelessWidget {
           child: Text(
             role,
             style: roleTextStyle ??
-                theme.textTheme.bodyText1!.copyWith(
+                theme.textTheme.bodyLarge!.copyWith(
                   color: AppColors.accentColor3,
                 ),
           ),

@@ -1,41 +1,34 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:aerium/values/values.dart';
 
 class AppTheme {
   static const _lightFillColor = Colors.black;
 
-  static final Color _lightFocusColor = Colors.black.withOpacity(0.12);
+  static final Color _lightFocusColor = Colors.black.withValues(alpha: 0.12);
 
   static ThemeData lightThemeData =
       themeData(lightColorScheme, _lightFocusColor);
 
   static ThemeData themeData(ColorScheme colorScheme, Color focusColor) {
     return ThemeData(
-      colorScheme: colorScheme,
       textTheme: _textTheme,
       iconTheme: IconThemeData(color: AppColors.white),
-      canvasColor: colorScheme.background,
+      canvasColor: colorScheme.surface,
       appBarTheme: AppBarTheme(
-        color: AppColors.deepBlue700,
+        backgroundColor: AppColors.deepBlue700,
       ),
-      scaffoldBackgroundColor: colorScheme.background,
+      scaffoldBackgroundColor: colorScheme.surface,
       highlightColor: Colors.transparent,
-      accentColor: colorScheme.primary,
       focusColor: AppColors.primaryColor,
       visualDensity: VisualDensity.adaptivePlatformDensity,
+      colorScheme: colorScheme.copyWith(secondary: colorScheme.primary),
     );
   }
 
   static const ColorScheme lightColorScheme = ColorScheme(
     primary: Color(0xFF2C3541),
-    primaryVariant: Color(0xFF0E1319),
     secondary: Color(0xFFEFF3F3),
-    secondaryVariant: Color(0xFFFAFBFB),
-    background: Color(0xFFFFFFFF),
     surface: Color(0xFFFAFBFB),
-    onBackground: Colors.white,
     error: _lightFillColor,
     onError: _lightFillColor,
     onPrimary: _lightFillColor,
@@ -130,84 +123,84 @@ class AppTheme {
 //    ),
 //  );
   static final TextTheme _textTheme = TextTheme(
-    headline1: TextStyle(
+    displayLarge: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_96,
       color: AppColors.primaryColor,
       fontWeight: _bold,
       fontStyle: FontStyle.normal,
     ),
-    headline2: TextStyle(
+    displayMedium: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_60,
       color: AppColors.primaryColor,
       fontWeight: _bold,
       fontStyle: FontStyle.normal,
     ),
-    headline3: TextStyle(
+    displaySmall: TextStyle(
       fontFamily: StringConst.PROXIMA_NOVA,
       fontSize: Sizes.TEXT_SIZE_48,
       color: AppColors.primaryColor,
       fontWeight: _bold,
       fontStyle: FontStyle.normal,
     ),
-    headline4: TextStyle(
+    headlineMedium: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_34,
       color: AppColors.primaryColor,
       fontWeight: _bold,
       fontStyle: FontStyle.normal,
     ),
-    headline5: TextStyle(
+    headlineSmall: TextStyle(
       fontFamily: StringConst.PROXIMA_NOVA,
       fontSize: Sizes.TEXT_SIZE_24,
       color: AppColors.primaryColor,
       fontWeight: _bold,
       fontStyle: FontStyle.normal,
     ),
-    headline6: TextStyle(
+    titleLarge: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_20,
       color: AppColors.primaryColor,
       fontWeight: _bold,
       fontStyle: FontStyle.normal,
     ),
-    subtitle1: TextStyle(
+    titleMedium: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_16,
       color: AppColors.secondaryColor,
       fontWeight: _semiBold,
       fontStyle: FontStyle.normal,
     ),
-    subtitle2: TextStyle(
+    titleSmall: TextStyle(
       fontFamily: StringConst.PROXIMA_NOVA,
       fontSize: Sizes.TEXT_SIZE_14,
       color: AppColors.secondaryColor,
       fontWeight: _semiBold,
       fontStyle: FontStyle.normal,
     ),
-    bodyText1: TextStyle(
+    bodyLarge: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_16,
       color: AppColors.secondaryColor,
       fontWeight: _regular,
       fontStyle: FontStyle.normal,
     ),
-    bodyText2: TextStyle(
+    bodyMedium: TextStyle(
       fontFamily: StringConst.PROXIMA_NOVA,
       fontSize: Sizes.TEXT_SIZE_14,
       color: AppColors.secondaryColor,
       fontWeight: _light,
       fontStyle: FontStyle.normal,
     ),
-    button: TextStyle(
+    labelLarge: TextStyle(
       fontFamily: StringConst.PROXIMA_NOVA,
       fontSize: Sizes.TEXT_SIZE_14,
       color: AppColors.secondaryColor,
       fontStyle: FontStyle.normal,
       fontWeight: _medium,
     ),
-    caption: TextStyle(
+    bodySmall: TextStyle(
       fontFamily: StringConst.CIRCE,
       fontSize: Sizes.TEXT_SIZE_12,
       color: AppColors.white,

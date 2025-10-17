@@ -48,7 +48,7 @@ class TrailingInfo extends StatelessWidget {
           InkWell(
             onTap: onLeadingWidgetPressed ??
                 () {
-                  Functions.launchUrl(StringConst.EMAIL_URL);
+                  Functions.launchUri(StringConst.EMAIL_URL);
                 },
             child: leadingWidget ??
                 CircularContainer(
@@ -69,7 +69,7 @@ class TrailingInfo extends StatelessWidget {
                 child: Text(
                   info,
                   textAlign: TextAlign.end,
-                  style: theme.textTheme.bodyText1!.copyWith(
+                  style: theme.textTheme.bodyLarge!.copyWith(
                     color: AppColors.black,
                     fontWeight: FontWeight.w200,
                   ),

@@ -32,7 +32,7 @@ class CustomAppBar extends StatelessWidget {
       title: Text(
         title!,
         style: titleTextStyle ??
-            theme.textTheme.headline6!.copyWith(
+            theme.textTheme.titleLarge!.copyWith(
               color: AppColors.secondaryColor,
             ),
       ),
@@ -72,7 +72,7 @@ class CustomAppBar extends StatelessWidget {
                       ),
                   onTap: onActionsPressed ??
                       () {
-                        Functions.launchUrl(StringConst.EMAIL_URL);
+                        Functions.launchUri(StringConst.EMAIL_URL);
 //                        Navigator.pushNamed(
 //                          context,
 //                          ContactPage.contactPageRoute,

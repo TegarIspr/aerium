@@ -121,6 +121,6 @@ class _CertificationPageMobileState extends State<CertificationPageMobile>
   }
 
   void _viewCertificate(String url) {
-    Functions.launchUrl(url);
+    Functions.launchUri(url);
   }
 }
